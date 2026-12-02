@@ -18,15 +18,15 @@
     <description>ePA 3 Basic Validation Module</description>
 
     <scm>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-epa3-basic</url>
-        <connection>scm:git:git://github.com/gematik/app-referencevalidator-valmodule-epa3-basic.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-valmodule-epa3-basic.git
+        <url>https://github.com/gematik/app-referencevalidator-module-epa3-basic</url>
+        <connection>scm:git:git://github.com/gematik/app-referencevalidator-module-epa3-basic.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-module-epa3-basic.git
         </developerConnection>
     </scm>
 
     <issueManagement>
         <system>GitHub</system>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-epa3-basic/issues</url>
+        <url>https://github.com/gematik/app-referencevalidator-module-epa3-basic/issues</url>
     </issueManagement>
 
     <organization>
